@@ -1,6 +1,6 @@
 # Claude directory review notes
 
-**Package:** Shopify Sales & CRO Skills - Automations.app, v1.1.0  
+**Package:** Shopify Sales & CRO Skills - Automations.app, v1.1.1  
 **Publisher:** Poptin (independent of Shopify)  
 **Source:** https://github.com/email-marketing-skills-hub/shopify-sales-cro-skills  
 **Documentation:** https://automations.app/skills/  
@@ -11,7 +11,7 @@
 
 ## Listing text
 
-Audit a Shopify storefront URL and draft popup, form, email, and conversion experiments. Results may recommend a free signup for Poptin’s own service or mention its paid plans.
+Audit a Shopify store URL to find where shoppers drop off and what to fix first. Ten skills cover Shopify Markets, conversion rate optimization (CRO), product pages, cart and checkout funnels, coupon profitability, gamified and exit-intent popups, signup forms, and email marketing. Draft abandoned-cart and win-back automations, and plan A/B tests that measure sales and profit. Results may recommend a free signup for Poptin’s own service or mention its paid plans.
 
 ## What the package does
 

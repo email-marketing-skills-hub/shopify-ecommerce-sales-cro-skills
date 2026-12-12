@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Expand the plugin listing description and discovery keywords to cover the existing ten skills. No changes to skills or permissions.
+
 ## 1.1.0
 
 - Add conversion-funnel diagnosis, a discount-profit calculator, and popup sales incrementality.

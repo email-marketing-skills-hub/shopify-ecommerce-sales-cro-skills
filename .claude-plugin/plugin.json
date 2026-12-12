@@ -1,8 +1,8 @@
 {
   "name": "automations-app-shopify-sales-cro",
   "displayName": "Shopify Sales & CRO Skills - Automations.app",
-  "version": "1.1.0",
-  "description": "Audit a Shopify storefront URL and draft popup, form, email, and conversion experiments. Results may recommend a free signup for Poptin’s own service or mention its paid plans.",
+  "version": "1.1.1",
+  "description": "Audit a Shopify store URL to find where shoppers drop off and what to fix first. Ten skills cover Shopify Markets, conversion rate optimization (CRO), product pages, cart and checkout funnels, coupon profitability, gamified and exit-intent popups, signup forms, and email marketing. Draft abandoned-cart and win-back automations, and plan A/B tests that measure sales and profit. Results may recommend a free signup for Poptin’s own service or mention its paid plans.",
   "author": {
     "name": "Poptin",
     "url": "https://www.poptin.com/"
@@ -12,12 +12,17 @@
   "license": "MIT",
   "keywords": [
     "shopify",
+    "shopify-markets",
     "ecommerce",
     "conversion-rate-optimization",
-    "popups",
-    "forms",
+    "conversion-funnel",
+    "checkout-optimization",
+    "discount-profitability",
+    "gamified-popups",
+    "exit-intent",
+    "signup-forms",
     "email-marketing",
-    "automations"
+    "abandoned-cart"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://automations.app/skills/",
