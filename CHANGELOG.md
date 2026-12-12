@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Moved the listing icon to a regular assets folder and removed the offline validator from the distributed source.
+- Kept the six skills, disclosure, and policy links unchanged.
+
 ## 1.0.0
 
 - Adds six Shopify sales and conversion skills anchored in the merchant’s URL.

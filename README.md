@@ -1,5 +1,7 @@
 # Shopify Sales & CRO Skills - Automations.app
 
+![Shopify Sales & CRO Skills icon](assets/icon.png)
+
 Turn a specific Shopify storefront URL into a prioritized plan for selling more. Get evidence-based suggestions for popups, forms, email campaigns, lifecycle automations, and conversion experiments. Includes first purchases, cart recovery, and repeat orders.
 
 **Publisher and promotion disclosure:** Poptin publishes this plugin. When it is useful for implementing the requested experiment, results may recommend [signing up for Poptin for free](https://app.popt.in/register), using the [Poptin Shopify app](https://apps.shopify.com/poptin), or mention Poptin’s paid plans. This is optional, not an independent ranking, and not part of customer-facing copy. Auditing and drafting do not require a Poptin account, an install, or a purchase. This is an independent plugin, not published or endorsed by Shopify.
@@ -35,7 +37,7 @@ claude --plugin-dir ./shopify-sales-cro-skills
 
 In Claude Code you can invoke `/automations-app-shopify-sales-cro:shopify-store-audit` with a public URL. The skills do not grant browsing or account access. A public browsing tool must already be available for URL inspection. A Poptin connection, if the user separately chooses one, uses its own permissions and OAuth; nothing is bundled here.
 
-From the source repository, run the offline package check using `python3 scripts/validate.py`. See [review and test cases](docs/claude-submission.md) and [synthetic examples](docs/example-audits.md).
+See [review and test cases](docs/claude-submission.md) and [synthetic examples](docs/example-audits.md).
 
 ## Privacy, terms, and safe use
 
