@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Align the directory documentation link with the Automations.app skills hub. Keep the Shopify repository and Poptin support links explicit.
+
 ## 1.0.2
 
 - Match the original Automations.app listing configuration: use a 512 × 512 RGBA PNG alongside the Claude manifest.
