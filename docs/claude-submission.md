@@ -1,6 +1,6 @@
 # Claude directory review notes
 
-**Package:** Shopify Sales & CRO Skills - Automations.app, v1.0.1  
+**Package:** Shopify Sales & CRO Skills - Automations.app, v1.0.2  
 **Publisher:** Poptin (independent of Shopify)  
 **Source:** https://github.com/email-marketing-skills-hub/shopify-sales-cro-skills  
 **Documentation:** [README](../README.md)  

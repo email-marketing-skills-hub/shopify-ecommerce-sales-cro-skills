@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Match the original Automations.app listing configuration: use a 512 × 512 RGBA PNG alongside the Claude manifest.
+- Keep the distributed bundle instruction-only.
+
 ## 1.0.1
 
 - Moved the listing icon to a regular assets folder and removed the offline validator from the distributed source.
