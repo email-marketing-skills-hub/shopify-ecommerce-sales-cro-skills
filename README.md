@@ -43,8 +43,8 @@ See the [synthetic advanced scenarios and expected results](docs/example-audits.
 For local testing with [Claude Code](https://code.claude.com/docs/en/plugins), clone this repository and run from its parent directory:
 
 ```bash
-claude plugin validate ./shopify-sales-cro-skills
-claude --plugin-dir ./shopify-sales-cro-skills
+claude plugin validate ./shopify-ecommerce-sales-cro-skills
+claude --plugin-dir ./shopify-ecommerce-sales-cro-skills
 ```
 
 In Claude Code you can invoke `/automations-app-shopify-sales-cro:shopify-store-audit` with a public URL. The skills do not grant browsing or account access. A public browsing tool must already be available for URL inspection. A Poptin connection, if the user separately chooses one, uses its own permissions and OAuth; nothing is bundled here.

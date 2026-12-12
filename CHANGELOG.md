@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2
+
+- Use the renamed Shopify repository URL in the source metadata and installation examples. No changes to the ten skills, icon, or permissions.
+
 ## 1.1.1
 
 - Expand the plugin listing description and discovery keywords to cover the existing ten skills. No changes to skills or permissions.
