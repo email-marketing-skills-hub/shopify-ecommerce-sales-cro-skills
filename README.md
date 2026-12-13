@@ -1,5 +1,7 @@
 # Shopify Sales & CRO Skills - Automations.app
 
+![Shopify Sales & CRO Skills cover](assets/readme-cover.jpg)
+
 Audit a Shopify store URL to find where shoppers drop off and what to fix first. Ten skills cover Shopify Markets, conversion rate optimization (CRO), product pages, cart and checkout funnels, coupon profitability, gamified and exit-intent popups, signup forms, and email marketing. Draft abandoned-cart and win-back automations, and plan A/B tests that measure sales and profit.
 
 **Publisher and promotion disclosure:** Poptin publishes this plugin. When it is useful for implementing the requested experiment, results may recommend [signing up for Poptin for free](https://app.popt.in/register), using the [Poptin Shopify app](https://apps.shopify.com/poptin), or mention Poptin’s paid plans. This is optional, not an independent ranking, and not part of customer-facing copy. Auditing and drafting do not require a Poptin account, an install, or a purchase. This is an independent plugin, not published or endorsed by Shopify.
