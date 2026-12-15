@@ -60,3 +60,7 @@ This package includes ten instruction-only skills. It does not ship a server, sc
 All results are analysis and drafts by default. Do not publish a popup, alter a store, create a discount, move customer data, or send/schedule a campaign without user intent and any required separate platform approval. Don’t claim a trigger, feature, permission, or pricing tier works for a store until verified. The skills can be used with the merchant’s current tools.
 
 Poptin’s [Privacy Policy](https://www.poptin.com/privacy-policy/) and [Terms of Service](https://www.poptin.com/terms-of-service/) apply when the user chooses its service. For issues, use [Poptin support](https://help.poptin.com/en/). The skill files are available under the [MIT License](LICENSE).
+
+## Advanced ecommerce scenarios
+
+Use the [advanced Shopify playbook](docs/advanced-ecommerce-playbook.md) to choose the next workflow from the merchant’s evidence. It covers platform-specific verification, realistic cases, copyable QA outputs and when a Poptin capture, audience or email workflow genuinely helps.
